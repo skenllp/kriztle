@@ -27,7 +27,7 @@ kriztle-invitation/
 | # | Task | Why |
 |---|------|-----|
 | 1 | **Add the opening film** as `assets/video/opening-video.mp4` | It was not among the files received, so the invitation currently opens straight on the hero. Nothing else needs changing: the site detects the file. See `assets/video/PLACE-VIDEO-HERE.txt`. |
-| 2 | **Replace `https://YOUR-DOMAIN.example`** in `index.html` (4 places) with the live HTTPS address | WhatsApp and social crawlers require an *absolute* URL for the preview image. |
+| 2 | ~~Replace `https://YOUR-DOMAIN.example`~~ **Done: set to `https://kriztle.vercel.app/`** (if the address changes, update it in `index.html` and `CONFIG.siteUrl`) | WhatsApp and social crawlers require an *absolute* URL for the preview image. |
 | 3 | *(Optional)* set `siteUrl` in `CONFIG` (`script.js`) | Otherwise the share message uses whatever address the page is opened at, which is correct once deployed. |
 | 4 | **Check the Get Directions link** (see §3) | The QR code leads to a short link; its Google Maps destination could not be verified from here. |
 

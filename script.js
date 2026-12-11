@@ -35,7 +35,7 @@ const CONFIG = {
 
   // Public address of the deployed invitation. Leave '' to use the address the
   // page is currently opened at (recommended once the site is live).
-  siteUrl: '',
+  siteUrl: 'https://kriztle.vercel.app/',
 
   contact: {
     phones: [
