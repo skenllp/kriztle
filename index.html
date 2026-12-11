@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KRIZTLE | Biodegradable Bottle Launching Ceremony</title>
+  <meta name="description" content="Join KRIZTLE Universe LLP for the PLA 1000 ML Biodegradable Bottle Launching Ceremony on 14 December 2026 at 12:00 PM.">
+  <meta name="theme-color" content="#052819">
+  <meta name="color-scheme" content="dark light">
+
+  <!--
+    DEPLOYMENT NOTE: replace every https://YOUR-DOMAIN.example below with the final
+    public HTTPS address of this site (see README.md, "Before you publish").
+    WhatsApp / social crawlers need an ABSOLUTE https URL for og:image.
+  -->
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <link rel="icon" type="image/png" href="assets/branding/favicon.png">
+  <link rel="apple-touch-icon" href="assets/branding/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KRIZTLE Universe LLP">
+  <meta property="og:title" content="KRIZTLE | Biodegradable Bottle Launching Ceremony">
+  <meta property="og:description" content="Join KRIZTLE Universe LLP for the PLA 1000 ML Biodegradable Bottle Launching Ceremony on 14 December 2026 at 12:00 PM.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.example/">
+  <meta property="og:image" content="https://YOUR-DOMAIN.example/assets/og/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KRIZTLE Biodegradable Bottle Launching Ceremony, PLA 1000 ML. Monday, 14 December 2026, 12:00 PM.">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KRIZTLE | Biodegradable Bottle Launching Ceremony">
+  <meta name="twitter:description" content="Join KRIZTLE Universe LLP for the PLA 1000 ML Biodegradable Bottle Launching Ceremony on 14 December 2026 at 12:00 PM.">
+  <meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/og/og-image.jpg">
+  <meta name="twitter:image:alt" content="KRIZTLE Biodegradable Bottle Launching Ceremony, PLA 1000 ML.">
+
+  <!-- Early state flags: JS enabled, reduced motion, and whether the opening video still has to play.
+       Kept inline so the page never flashes the wrong state. -->
+  <script>
+    (function () {
+      var h = document.documentElement;
+      h.className = h.className.replace('no-js', 'js');
+      try {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('reduce-motion');
+        var replay = /[?&]intro=1(?:&|$)/.test(location.search);   // ?intro=1 replays the opening film
+        if ((replay || (!sessionStorage.getItem('kriztle-intro-seen') && !location.hash)) && !h.classList.contains('reduce-motion')) {
+          h.classList.add('intro-pending');
+        }
+      } catch (e) {}
+      // Failsafe: if script.js never starts, reveal everything and drop the overlay.
+      window.__kzFailsafe = setTimeout(function () {
+        h.classList.remove('intro-pending', 'intro-active');
+        h.classList.add('reveal-failsafe');
+      }, 8000);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/backgrounds/main-leaf-background.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.countdown, .intro, .fab { display: none !important; }</style></noscript>
+</head>
+
+<body>
+  <a class="skip-link" href="#invitation">Skip to the invitation</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- ============ OPENING VIDEO (shown only once per session) ============ -->
+  <div class="intro" id="intro" role="dialog" aria-label="Opening film" aria-modal="true" hidden>
+    <video id="intro-video" class="intro__video" muted playsinline preload="auto" aria-hidden="true"></video>
+    <div class="intro__controls">
+      <button type="button" class="intro__btn" id="intro-sound" aria-pressed="false" aria-label="Turn sound on">
+        <svg class="icon icon--sound-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        <svg class="icon icon--sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        <span class="sr-only">Sound</span>
+      </button>
+      <button type="button" class="intro__btn intro__btn--skip" id="intro-skip">Skip Intro</button>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGATION (appears after the hero) ============ -->
+  <header class="site-nav" id="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="#top" aria-label="KRIZTLE, back to the top">
+        <img src="assets/branding/kriztle-logo-white.png" alt="KRIZTLE" width="766" height="207">
+      </a>
+      <nav class="site-nav__links" aria-label="Invitation sections">
+        <a href="#programme">Programme</a>
+        <a href="#venue">Venue</a>
+        <button type="button" class="site-nav__share" data-action="share" aria-label="Share this invitation">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4M5 12v6a2 2 0 002 2h10a2 2 0 002-2v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Share</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ 06. HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <img class="hero__bg" src="assets/backgrounds/main-leaf-background.webp" alt="" width="1753" height="1487" fetchpriority="high" decoding="async">
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <img class="hero__logo" data-reveal data-delay="1" src="assets/branding/kriztle-logo-white.png" alt="KRIZTLE®, Drink Nature" width="766" height="207" fetchpriority="high">
+          <p class="hero__invited" data-reveal data-delay="3">You are cordially invited</p>
+          <span class="divider divider--center" data-reveal data-delay="3" aria-hidden="true"></span>
+          <h1 class="hero__title" id="hero-title" data-reveal data-delay="4">
+            <span>Biodegradable Bottle</span>
+            <span>Launching Ceremony</span>
+          </h1>
+          <p class="hero__product" data-reveal data-delay="5">PLA 1000 ML</p>
+          <p class="hero__support" data-reveal data-delay="6">An Innovative Step Towards a Greener Tomorrow!</p>
+        </div>
+
+        <div class="hero__media" data-reveal data-delay="6">
+          <picture>
+            <source srcset="assets/products/four-bottle-showcase.webp" type="image/webp">
+            <img src="assets/products/four-bottle-showcase.png" alt="The KRIZTLE bottle range on a gold-rimmed podium: two square bottles and two 1000 ML bottles with green caps." width="1100" height="1100" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+
+        <div class="hero__meta" data-reveal data-delay="7">
+          <p class="hero__date"><time datetime="2026-12-14T12:00:00+05:30">Monday, 14 December 2026</time></p>
+          <p class="hero__time">12:00 PM IST</p>
+        </div>
+
+        <a class="scroll-cue" href="#invitation" data-reveal data-delay="8" aria-label="Scroll to the invitation">
+          <span class="scroll-cue__label">Scroll</span>
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+    <div id="hero-end" class="sentinel" aria-hidden="true"></div>
+
+    <!-- ============ 07. FORMAL INVITATION ============ -->
+    <section class="section section--ivory invitation" id="invitation" aria-labelledby="invitation-title">
+      <svg class="botanical botanical--tl" viewBox="0 0 220 260" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" class="botanical__draw">
+          <path d="M10 250 C 40 190, 80 120, 190 10"/>
+          <path d="M44 196 C 20 176, 18 148, 30 128 C 50 140, 60 168, 44 196 Z"/>
+          <path d="M72 150 C 52 124, 56 96, 74 78 C 90 98, 90 128, 72 150 Z"/>
+          <path d="M104 106 C 88 80, 96 54, 118 40 C 130 62, 124 88, 104 106 Z"/>
+          <path d="M56 168 C 84 178, 110 170, 124 150 C 100 138, 70 146, 56 168 Z"/>
+          <path d="M92 124 C 120 130, 146 120, 160 100 C 134 90, 106 100, 92 124 Z"/>
+        </g>
+      </svg>
+      <svg class="botanical botanical--br" viewBox="0 0 220 260" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" class="botanical__draw">
+          <path d="M10 250 C 40 190, 80 120, 190 10"/>
+          <path d="M44 196 C 20 176, 18 148, 30 128 C 50 140, 60 168, 44 196 Z"/>
+          <path d="M72 150 C 52 124, 56 96, 74 78 C 90 98, 90 128, 72 150 Z"/>
+          <path d="M104 106 C 88 80, 96 54, 118 40 C 130 62, 124 88, 104 106 Z"/>
+          <path d="M56 168 C 84 178, 110 170, 124 150 C 100 138, 70 146, 56 168 Z"/>
+          <path d="M92 124 C 120 130, 146 120, 160 100 C 134 90, 106 100, 92 124 Z"/>
+        </g>
+      </svg>
+
+      <div class="container container--narrow text-center">
+        <p class="eyebrow eyebrow--ink" data-reveal>The Invitation</p>
+        <p class="invitation__lead" data-reveal data-delay="1">Cordially Invite you to the</p>
+        <h2 class="heading heading--serif" id="invitation-title" data-reveal data-delay="2">Biodegradable Bottle<br>Launching Ceremony</h2>
+        <span class="divider divider--center divider--ink" data-reveal data-delay="3" aria-hidden="true"></span>
+
+        <div class="invitation__body">
+          <p class="invitation__theme" data-reveal data-delay="3">An Innovative Step Towards a Greener Tomorrow!</p>
+          <p data-reveal data-delay="4">We are delighted to invite you to the inauguration of our innovative eco friendly biodegradable bottle, Marking a significant milestone in our journey towards environmental sustainability and responsible innovation.</p>
+          <p data-reveal data-delay="5">Join us as we embark on a new chapter dedicated to a cleaner, greener and more sustainable future.</p>
+        </div>
+
+        <p class="signature" data-reveal data-delay="6">
+          <span class="signature__name">Management &amp; Team</span>
+          <span class="signature__org">KRIZTLE Universe LLP</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 08. EVENT DETAILS + COUNTDOWN ============ -->
+    <section class="section section--emerald event" id="event" aria-labelledby="event-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--gold text-center" data-reveal>Save the date</p>
+        <h2 class="sr-only" id="event-title">Event details and countdown</h2>
+
+        <div class="event__grid">
+          <div class="event__date" data-reveal data-delay="1">
+            <span class="event__day">14</span>
+            <span class="event__month">December 2026</span>
+            <span class="event__weekday">Monday</span>
+            <span class="event__time">12:00 PM</span>
+          </div>
+
+          <div class="event__where" data-reveal data-delay="2">
+            <span class="divider" aria-hidden="true"></span>
+            <p class="event__venue">KRIZTLE Universe LLP</p>
+            <p class="event__place">Company Compound</p>
+          </div>
+        </div>
+
+        <div class="countdown" id="countdown" role="timer" aria-label="Time remaining until the launching ceremony" data-reveal data-delay="3">
+          <div class="countdown__grid" id="countdown-grid">
+            <div class="countdown__unit"><span class="countdown__num" id="cd-days">00</span><span class="countdown__label">Days</span></div>
+            <div class="countdown__unit"><span class="countdown__num" id="cd-hours">00</span><span class="countdown__label">Hours</span></div>
+            <div class="countdown__unit"><span class="countdown__num" id="cd-minutes">00</span><span class="countdown__label">Minutes</span></div>
+            <div class="countdown__unit"><span class="countdown__num" id="cd-seconds">00</span><span class="countdown__label">Seconds</span></div>
+          </div>
+          <p class="countdown__done" id="countdown-done" hidden>The Launching Ceremony Has Begun.</p>
+          <p class="sr-only" id="countdown-sr" aria-live="polite"></p>
+        </div>
+
+        <div class="event__actions" data-reveal data-delay="4">
+          <a class="btn btn--solid" href="https://scan.page/glHkS7" target="_blank" rel="noopener" data-directions>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            Get Directions
+          </a>
+          <button type="button" class="btn btn--outline" data-action="calendar">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Add to Calendar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09. DISTINGUISHED GUESTS ============ -->
+    <section class="section section--ivory guests" id="guests" aria-labelledby="guests-title">
+      <div class="container">
+        <header class="section-head text-center">
+          <p class="eyebrow eyebrow--ink" data-reveal>Honouring Our Guests</p>
+          <h2 class="heading heading--serif" id="guests-title" data-reveal data-delay="1">Distinguished Guests</h2>
+          <span class="divider divider--center divider--ink" data-reveal data-delay="2" aria-hidden="true"></span>
+        </header>
+
+        <div class="guests__grid">
+          <figure class="guest" data-reveal data-delay="1">
+            <div class="guest__frame">
+              <img src="assets/guests/inauguration-guest.png" alt="Portrait of Shri. Kunhalikutty Sahib, Honourable Minister for Industries, Government of Kerala" width="339" height="347" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guest__caption">
+              <span class="guest__role">Inauguration</span>
+              <span class="guest__name">SHRI. KUNHALIKUTTY SAHIB</span>
+              <span class="guest__title">Honourable Minister for Industries, Government of Kerala</span>
+            </figcaption>
+          </figure>
+
+          <figure class="guest" data-reveal data-delay="2">
+            <div class="guest__frame">
+              <img src="assets/guests/presidential-guest.png" alt="Portrait of Adv. M. Rahmathulla, Honourable MLA" width="339" height="347" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guest__caption">
+              <span class="guest__role">Presidential Address</span>
+              <span class="guest__name">ADV. M. RAHMATHULLA</span>
+              <span class="guest__title">Honourable MLA</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. PROGRAMME ============ -->
+    <section class="section section--programme programme" id="programme" aria-labelledby="programme-title">
+      <div class="programme__bg" aria-hidden="true"></div>
+      <div class="container container--timeline">
+        <header class="section-head text-center">
+          <p class="eyebrow eyebrow--gold" data-reveal>Order of the Day</p>
+          <h2 class="heading heading--serif heading--ivory" id="programme-title" data-reveal data-delay="1">Programme</h2>
+          <span class="divider divider--center" data-reveal data-delay="2" aria-hidden="true"></span>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <p class="timeline__role">Inauguration</p>
+            <p class="timeline__name">SHRI. KUNHALIKUTTY SAHIB</p>
+            <p class="timeline__title">Honourable Minister for Industries, Government of Kerala</p>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <p class="timeline__role">Presidential Address</p>
+            <p class="timeline__name">ADV. M. RAHMATHULLA</p>
+            <p class="timeline__title">Honourable MLA</p>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <p class="timeline__role">Welcome Address</p>
+            <p class="timeline__name">Shri. SHANAVAS M</p>
+            <p class="timeline__title">Managing Director, Kriztle Universe LLP</p>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <p class="timeline__role">Keynote Address</p>
+            <p class="timeline__name">Shri. JABBAR HAJI</p>
+            <p class="timeline__title">District Panchayat President</p>
+          </li>
+
+          <li class="timeline__item timeline__item--felicitations" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <p class="timeline__role">Felicitations</p>
+            <ul class="felicitations">
+              <li>
+                <p class="timeline__name">Shri. GIRISH M</p>
+                <p class="timeline__title">General Manager, District Industries Center, Malappuram</p>
+              </li>
+              <li>
+                <p class="timeline__name">Shri. VALLANCHIRA ABDUL MAJEED</p>
+                <p class="timeline__title">Municipal Chairperson</p>
+              </li>
+              <li>
+                <p class="timeline__name">Adv. BEENA JOSEPH</p>
+                <p class="timeline__title">Municipal Vice Chairperson</p>
+              </li>
+              <li>
+                <p class="timeline__name">Smt. SALEENA TEACHER</p>
+                <p class="timeline__title">Ward councillor Patterkulam</p>
+              </li>
+              <li>
+                <p class="timeline__name">Shri. SIDHEEK</p>
+                <p class="timeline__title">LSGD Malappuram District Joint Director</p>
+              </li>
+              <li>
+                <p class="timeline__name">Shri. VINSIN. U</p>
+                <p class="timeline__title">BJP Mandalam President, Manjeri</p>
+              </li>
+              <li>
+                <p class="timeline__name">Shri. M A RASHEED</p>
+                <p class="timeline__title">Councillor Narukara</p>
+              </li>
+            </ul>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <p class="timeline__role">Vote of Thanks</p>
+            <p class="timeline__name">Shri. ABOOBACKER ALUNGAL</p>
+            <p class="timeline__title">Managing Director, Mambuz India Pvt Ltd.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 11. PRODUCT SHOWCASE ============ -->
+    <section class="section section--ivory products" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <header class="section-head text-center">
+          <p class="eyebrow eyebrow--ink" data-reveal>The Launch</p>
+          <h2 class="heading heading--serif" id="products-title" data-reveal data-delay="1">
+            <span class="block">Nature Inside.</span>
+            <span class="block">Innovation Outside.</span>
+          </h2>
+          <span class="divider divider--center divider--ink" data-reveal data-delay="2" aria-hidden="true"></span>
+        </header>
+
+        <div class="products__feature">
+          <div class="stage" data-reveal data-delay="1">
+            <img class="stage__bg" src="assets/backgrounds/product-podium.webp" alt="" width="1086" height="1448" loading="lazy" decoding="async">
+            <picture>
+              <source srcset="assets/products/bottle-1000ml.webp" type="image/webp">
+              <img class="stage__bottle" src="assets/products/bottle-1000ml.png" alt="KRIZTLE PLA 1000 ML bottle with green cap, Spring of Silent Valley label, Zero Micro Plastic, 100% Biodegradable" width="760" height="1274" loading="lazy" decoding="async">
+            </picture>
+          </div>
+
+          <div class="products__text" data-reveal data-delay="3">
+            <p class="eyebrow eyebrow--ink">Launching Product</p>
+            <h3 class="products__name">PLA 1000 ML</h3>
+            <span class="divider divider--ink" aria-hidden="true"></span>
+            <p class="products__lead">First time in India.</p>
+            <p>An innovative, eco friendly biodegradable bottle, marking a significant milestone in KRIZTLE’s journey towards environmental sustainability and responsible innovation.</p>
+            <p class="products__label-note">Label on the bottle reads: <em>Zero Micro Plastic · 100% Biodegradable</em></p>
+          </div>
+        </div>
+
+        <div class="products__range">
+          <figure class="range-item" data-reveal data-delay="1">
+            <div class="range-item__img">
+              <picture>
+                <source srcset="assets/products/bottle-500ml.webp" type="image/webp">
+                <img src="assets/products/bottle-500ml.png" alt="KRIZTLE 500 ML transparent bottle with green cap and vertical KRIZTLE label" width="760" height="1274" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>KRIZTLE 500 ML</figcaption>
+          </figure>
+
+          <figure class="range-item range-item--wide" data-reveal data-delay="2">
+            <div class="range-item__img">
+              <picture>
+                <source srcset="assets/products/four-bottle-showcase.webp" type="image/webp">
+                <img src="assets/products/four-bottle-showcase.png" alt="The KRIZTLE bottle range displayed together on a gold-rimmed podium" width="1100" height="1100" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>The KRIZTLE range</figcaption>
+          </figure>
+
+          <figure class="range-item" data-reveal data-delay="3">
+            <div class="range-item__img">
+              <picture>
+                <source srcset="assets/products/bottle-1000ml.webp" type="image/webp">
+                <img src="assets/products/bottle-1000ml.png" alt="KRIZTLE 1000 ML transparent bottle with green cap and wave-pattern body" width="760" height="1274" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>KRIZTLE 1000 ML</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12. CINEMATIC NATURE TRANSITION ============ -->
+    <section class="nature" id="nature" aria-labelledby="nature-title">
+      <div class="nature__bg" id="nature-bg" aria-hidden="true"></div>
+      <div class="nature__veil" aria-hidden="true"></div>
+      <div class="container text-center nature__content">
+        <h2 class="nature__title" id="nature-title" data-reveal>
+          <span class="block">An Innovative Step</span>
+          <span class="block">Towards a Greener Tomorrow.</span>
+        </h2>
+        <span class="divider divider--center" data-reveal data-delay="2" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ============ 13. VENUE ============ -->
+    <section class="section section--ivory venue" id="venue" aria-labelledby="venue-title">
+      <div class="container">
+        <header class="section-head text-center">
+          <p class="eyebrow eyebrow--ink" data-reveal>Venue &amp; Directions</p>
+          <h2 class="heading heading--serif" id="venue-title" data-reveal data-delay="1">Where We Gather</h2>
+          <span class="divider divider--center divider--ink" data-reveal data-delay="2" aria-hidden="true"></span>
+        </header>
+
+        <div class="venue__grid">
+          <dl class="venue__details" data-reveal data-delay="1">
+            <div class="venue__row">
+              <dt>Venue</dt>
+              <dd><strong>KRIZTLE Universe LLP</strong><br>Company Compound</dd>
+            </div>
+            <div class="venue__row">
+              <dt>Date</dt>
+              <dd>14 December 2026, Monday</dd>
+            </div>
+            <div class="venue__row">
+              <dt>Time</dt>
+              <dd>12:00 PM</dd>
+            </div>
+            <div class="venue__cta">
+              <a class="btn btn--dark" href="https://scan.page/glHkS7" target="_blank" rel="noopener" data-directions>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                Get Directions
+              </a>
+            </div>
+          </dl>
+
+          <figure class="venue__qr" data-reveal data-delay="2">
+            <img src="assets/venue/venue-qr.png" alt="Scan me: QR code that opens the venue location" width="318" height="318" loading="lazy" decoding="async">
+            <figcaption>Scan to open the venue location</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 14. CLOSING ============ -->
+    <section class="section section--emerald closing" id="closing" aria-labelledby="closing-title">
+      <div class="container container--narrow text-center">
+        <h2 class="heading heading--serif heading--ivory" id="closing-title" data-reveal>Your Presence Will Make<br>This Occasion Special.</h2>
+        <span class="divider divider--center" data-reveal data-delay="1" aria-hidden="true"></span>
+        <p class="closing__message" data-reveal data-delay="2">Your esteemed presence and valuable support will make this special occasion even more memorable.</p>
+
+        <p class="closing__regards" data-reveal data-delay="3">
+          <span class="closing__with">With Warm Regards</span>
+          <span class="signature__name">Management &amp; Team</span>
+          <span class="signature__org">KRIZTLE Universe LLP</span>
+        </p>
+
+        <div class="closing__brand" data-reveal data-delay="4">
+          <img src="assets/branding/kriztle-logo-white.png" alt="KRIZTLE®, Drink Nature" width="766" height="207" loading="lazy" decoding="async">
+        </div>
+
+        <address class="contact" data-reveal data-delay="5">
+          <a class="contact__link" href="tel:+918921042849" data-contact="phone1">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4-1.8 1.4a11 11 0 005.1 5.1l1.4-1.8 4 1.4v2.8a2 2 0 01-2.2 2A15.5 15.5 0 014.6 5.7a2 2 0 012-2.2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>+91 8921042849</span>
+          </a>
+          <a class="contact__link" href="tel:+919947777140" data-contact="phone2">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4-1.8 1.4a11 11 0 005.1 5.1l1.4-1.8 4 1.4v2.8a2 2 0 01-2.2 2A15.5 15.5 0 014.6 5.7a2 2 0 012-2.2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>+91 9947777140</span>
+          </a>
+          <a class="contact__link" href="mailto:corporateenquiry@kriztle.in" data-contact="email">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>corporateenquiry@kriztle.in</span>
+          </a>
+          <a class="contact__link" href="https://kriztle.in" target="_blank" rel="noopener" data-contact="website">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.5 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.5-3.5-8.5s1-5.9 3.5-8.5z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span>kriztle.in</span>
+          </a>
+        </address>
+
+        <div class="closing__share" data-reveal data-delay="6">
+          <button type="button" class="btn btn--outline" data-action="share">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4M5 12v6a2 2 0 002 2h10a2 2 0 002-2v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Share Invitation
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; KRIZTLE Universe LLP</p>
+  </footer>
+
+  <!-- ============ 15. SHARING ============ -->
+  <button type="button" class="fab" data-action="share" aria-label="Share this invitation">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4M5 12v6a2 2 0 002 2h10a2 2 0 002-2v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="share-panel" id="share-panel" role="dialog" aria-modal="true" aria-labelledby="share-title" hidden>
+    <div class="share-panel__backdrop" data-share-close></div>
+    <div class="share-panel__card">
+      <h2 class="share-panel__title" id="share-title">Share Invitation</h2>
+      <p class="share-panel__text">Send this invitation to a guest.</p>
+      <div class="share-panel__actions">
+        <a class="btn btn--solid" id="share-whatsapp" href="https://wa.me/" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 00-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1012 3.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8.5c.2 3 2.5 5.4 5.6 6.2l1.2-1.4-2-1-.9.7a4.5 4.5 0 01-2-2l.7-.9-1-2L9 8.5z" fill="currentColor"/></svg>
+          Share on WhatsApp
+        </a>
+        <button type="button" class="btn btn--outline" id="share-copy">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.5 8.5v-2a2 2 0 00-2-2h-7a2 2 0 00-2 2v7a2 2 0 002 2h2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          Copy invitation link
+        </button>
+        <button type="button" class="btn btn--text" data-share-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

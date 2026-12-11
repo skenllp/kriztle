@@ -1,0 +1,16 @@
+Put the cinematic opening film in this folder as:
+
+    opening-video.mp4        (H.264 + AAC, ideally under 6 MB, 6-12 seconds)
+
+The website finds it automatically: no code change is needed.
+Until the file exists, the invitation simply opens straight onto the hero.
+
+Optional static first frame (shown while the video loads):
+
+    ffmpeg -i opening-video.mp4 -frames:v 1 -vf "scale=1280:-2" -c:v libwebp -quality 80 first-frame.webp
+
+then set   poster: 'assets/video/first-frame.webp'   in CONFIG.openingVideo (script.js).
+
+Recommended encode for mobile data:
+
+    ffmpeg -i source.mov -c:v libx264 -preset slow -crf 26 -vf "scale=-2:720" -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 96k opening-video.mp4
