@@ -122,9 +122,11 @@ paste it into `CONFIG.venue.directionsUrl` in `script.js`. Set it to `''` to dis
 
 ## 4b. Background music
 
-A round music button sits at the bottom-left. Sound is **off until a guest taps it** (browsers block
-sound that starts by itself, and unexpected audio is unwelcome in meetings). It fades in and out, loops,
-pauses when the tab is hidden, and loads only after the first tap, so it costs no mobile data otherwise.
+The music **starts automatically**, as early as browsers allow. Browsers refuse sound until the guest has
+touched the page, so the site tries on load and, if refused, starts on the guest's **first tap, click or key
+press** (scrolling alone does not count). It waits for the opening film to finish so the two never overlap.
+A round button at the bottom-left pauses or resumes it; if a guest pauses it, it stays off for that visit.
+It fades in and out, loops, and pauses when the tab is hidden.
 Volume and fade length are in `CONFIG.music`. Replace `assets/audio/background-music.mp3` to change the track.
 
 **Licence:** the file came from a "royalty free" video-download source. Please confirm its licence and

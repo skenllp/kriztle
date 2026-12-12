@@ -159,6 +159,7 @@ function initOpeningVideo() {
     html.classList.remove('intro-pending', 'intro-active');
     if (overlay) overlay.hidden = true;
     startHeroAnimations();
+    document.dispatchEvent(new Event('kriztle:intro-done'));
     return;
   }
 
@@ -252,6 +253,7 @@ function closeOpeningVideo(options) {
       try { video.pause(); video.removeAttribute('src'); video.load(); } catch (e) { /* ignore */ }
     }
     startHeroAnimations();
+    document.dispatchEvent(new Event('kriztle:intro-done'));
   };
 
   if (!overlay || instant || prefersReducedMotion()) {
@@ -668,6 +670,8 @@ function initSharing() {
    BACKGROUND MUSIC
    Browsers do not allow sound to start by itself, so it begins when a guest taps the button.
    -------------------------------------------------------------------------- */
+const MUSIC_KEY = 'kriztle-music';
+
 function initMusic() {
   const audio = $('#bg-music');
   const btn = $('#music-btn');
@@ -696,17 +700,20 @@ function initMusic() {
     }, stepMs);
   }
 
-  async function start() {
+  async function start(silent) {
     wantsPlaying = true;
     audio.volume = 0;
     try {
       await audio.play();
       setUi(true);
       fadeTo(target);
+      disarmGestures();
+      return true;
     } catch (err) {
       wantsPlaying = false;
       setUi(false);
-      showToast('Sorry, the music could not be played.');
+      if (!silent) showToast('Sorry, the music could not be played.');
+      return false;
     }
   }
 
@@ -717,8 +724,47 @@ function initMusic() {
   }
 
   btn.addEventListener('click', function () {
-    if (wantsPlaying) stop(); else start();
+    if (wantsPlaying) {
+      storageSet(MUSIC_KEY, 'off');          // guest chose silence: respect it for this visit
+      stop();
+    } else {
+      storageSet(MUSIC_KEY, 'on');
+      start(false);
+    }
   });
+
+  /* Automatic start. Browsers only allow sound after the guest has touched the page, so we
+     try straight away and, if refused, start on the very first tap, click or key press. */
+  const gestureEvents = ['pointerdown', 'touchend', 'click', 'keydown'];
+  let armed = false;
+
+  function onGesture(event) {
+    if (event.target && event.target.closest && event.target.closest('.music-btn')) return;
+    if (introIsShowing()) return;               // never talk over the opening film
+    autoStart();
+  }
+  function armGestures() {
+    if (armed) return;
+    armed = true;
+    gestureEvents.forEach(function (name) { document.addEventListener(name, onGesture, { passive: true }); });
+  }
+  function disarmGestures() {
+    if (!armed) return;
+    armed = false;
+    gestureEvents.forEach(function (name) { document.removeEventListener(name, onGesture); });
+  }
+  function introIsShowing() {
+    return html.classList.contains('intro-active') || html.classList.contains('intro-pending');
+  }
+  async function autoStart() {
+    if (wantsPlaying || storageGet(MUSIC_KEY) === 'off') return;
+    if (introIsShowing()) { armGestures(); return; }
+    const ok = await start(true);
+    if (!ok) armGestures();
+  }
+
+  document.addEventListener('kriztle:intro-done', autoStart);
+  autoStart();
 
   // Never keep playing in a hidden tab
   document.addEventListener('visibilitychange', function () {
