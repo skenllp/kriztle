@@ -148,9 +148,10 @@ html.intro-active body { overflow: hidden; height: 100%; }
   font-size: .85rem;
   font-weight: 600;
   text-decoration: none;
-  transform: translateY(-200%);
+  transform: translateY(calc(-100% - 1.5rem));
+  visibility: hidden;
 }
-.skip-link:focus { transform: none; }
+.skip-link:focus { transform: none; visibility: visible; }
 
 
 /* ==========================================================================

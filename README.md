@@ -14,7 +14,7 @@ kriztle-invitation/
     ├── branding/    kriztle-logo-white.svg / -emerald.svg / -original.svg, zero-micro-plastic-badge.svg, spring-of-silent-valley.svg, favicon.png
     ├── products/    bottle-500ml, bottle-1000ml, four-bottle-showcase  (.webp + .png fallback)
     ├── backgrounds/ main-leaf-background, programme-background, cinematic-forest, product-podium (.webp)
-    ├── guests/      inauguration-guest.png, presidential-guest.png
+    ├── guests/      inauguration-guest.png, launching-guest.png
     ├── venue/       venue-qr.png
     ├── audio/       background-music.mp3  (96 kbps, ~1.4 MB, loops)
     ├── og/          og-image.jpg  (1200 × 630)
@@ -56,7 +56,7 @@ cross-checked at full resolution.
 | Event | **Biodegradable Bottle Launching Ceremony** · PLA 1000 ML |
 | Date / time | 14 December 2026, Monday · 12:00 PM |
 | Venue | KRIZTLE Universe LLP, Company Compound |
-| Programme order | Inauguration → Presidential Address → Welcome Address → Keynote Address → Felicitations (7 names) → Vote of Thanks |
+| Programme order | Welcome Address → Presidential Address → Inauguration → Biodegradable Proof Creation Launching → Keynote Address → Felicitations (7 names) → Vote of Thanks (updated 12 Dec from the revised programme image) |
 | Contacts | +91 8921042849 · +91 9947777140 · corporateenquiry@kriztle.in · kriztle.in |
 
 ### Discrepancies and judgement calls (please review)
@@ -86,6 +86,16 @@ cross-checked at full resolution.
    printed on the bottle label and the invitation. No certifications or guarantees were added.
 10. **Address**: the PDF gives only "Company Compound", so no street address, coordinates or map
     preview were invented.
+
+---
+
+### Revised programme (12 December)
+
+The programme was replaced with the new order supplied on 12 Dec. Please confirm one line: the fourth entry
+reads **"Biodegradable Proof Creation Launching"** in the revised image; it is shown exactly as printed, but
+"Proof" may be a typo (for example "Product"). Edit it in `index.html` (two places: guest section and
+timeline). The earlier "Presidential Address" portrait (Adv. M. Rahmathulla) now carries that entry's title,
+and Shri. Shanavas M (Presidential Address) has no portrait in the files received.
 
 ---
 
