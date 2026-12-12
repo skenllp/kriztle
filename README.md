@@ -11,7 +11,7 @@ kriztle-invitation/
 ├── script.js       CONFIG object at the top, then one function per feature
 ├── README.md
 └── assets/
-    ├── branding/    kriztle-logo-white.png, favicon.png
+    ├── branding/    kriztle-logo-white.svg / -emerald.svg / -original.svg, zero-micro-plastic-badge.svg, spring-of-silent-valley.svg, favicon.png
     ├── products/    bottle-500ml, bottle-1000ml, four-bottle-showcase  (.webp + .png fallback)
     ├── backgrounds/ main-leaf-background, programme-background, cinematic-forest, product-podium (.webp)
     ├── guests/      inauguration-guest.png, presidential-guest.png
@@ -63,8 +63,10 @@ cross-checked at full resolution.
 1. **Opening video not supplied.** Only the PDF, five images and the brief arrived. No `opening-video.mp4`,
    first/last frames, separate logo file, "cinematic forest", "programme background" or the
    droplet/leaf/splash/mist decorations.
-2. **Logo** was extracted from the PDF (page 4) and made transparent. It is the white lockup only, and
-   it already contains the "DRINK NATURE" tagline, so the tagline is not repeated as separate text.
+2. **Logos** are now the official vector files you supplied, converted losslessly to SVG: the wordmark
+   (original navy, plus white and emerald single-colour versions for dark and ivory sections), the
+   "Zero Micro Plastic · 100% Biodegradable" badge and the "Spring of Silent Valley" mark. The wordmark
+   already contains "DRINK NATURE", so the tagline is not repeated as separate text.
 3. **Backgrounds**: `main-leaf-background` and `programme-background` are cropped from the PDF's own leaf
    artwork; `cinematic-forest` is your "Dew-Kissed Leaves in Sunlight" image; `product-podium` is your
    podium image. The separate decoration assets were not supplied, so none are used.
