@@ -16,6 +16,7 @@ kriztle-invitation/
     ├── backgrounds/ main-leaf-background, programme-background, cinematic-forest, product-podium (.webp)
     ├── guests/      inauguration-guest.png, presidential-guest.png
     ├── venue/       venue-qr.png
+    ├── audio/       background-music.mp3  (96 kbps, ~1.4 MB, loops)
     ├── og/          og-image.jpg  (1200 × 630)
     └── video/       PLACE-VIDEO-HERE.txt   ← drop opening-video.mp4 here
 ```
@@ -116,6 +117,18 @@ paste it into `CONFIG.venue.directionsUrl` in `script.js`. Set it to `''` to dis
 * Shape handling: the film is shown whole (`contain`, never distorted); if its shape is within 12% of the
   screen's it fills the screen (`cover`).
 * **To replay while testing:** open `index.html?intro=1`.
+
+---
+
+## 4b. Background music
+
+A round music button sits at the bottom-left. Sound is **off until a guest taps it** (browsers block
+sound that starts by itself, and unexpected audio is unwelcome in meetings). It fades in and out, loops,
+pauses when the tab is hidden, and loads only after the first tap, so it costs no mobile data otherwise.
+Volume and fade length are in `CONFIG.music`. Replace `assets/audio/background-music.mp3` to change the track.
+
+**Licence:** the file came from a "royalty free" video-download source. Please confirm its licence and
+whether it requires credit before the public launch.
 
 ---
 

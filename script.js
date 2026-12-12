@@ -63,6 +63,11 @@ const CONFIG = {
     ]
   },
 
+  music: {
+    volume: 0.5,       // 0 to 1
+    fadeMs: 1200       // fade in / out when toggled
+  },
+
   openingVideo: {
     enabled: true,
     src: 'assets/video/opening-video.mp4',
@@ -121,7 +126,7 @@ function showToast(message) {
 
 /** Make the page behind the opening film / dialog unreachable by keyboard and screen readers. */
 function setBackgroundInert(isInert) {
-  ['main', '.site-nav', '.site-footer', '.fab'].forEach(function (selector) {
+  ['main', '.site-nav', '.site-footer', '.fab', '.music-btn'].forEach(function (selector) {
     $$(selector).forEach(function (el) {
       if (isInert) { el.setAttribute('inert', ''); } else { el.removeAttribute('inert'); }
     });
@@ -660,6 +665,78 @@ function initSharing() {
 
 
 /* --------------------------------------------------------------------------
+   BACKGROUND MUSIC
+   Browsers do not allow sound to start by itself, so it begins when a guest taps the button.
+   -------------------------------------------------------------------------- */
+function initMusic() {
+  const audio = $('#bg-music');
+  const btn = $('#music-btn');
+  if (!audio || !btn) return;
+
+  const target = Math.min(Math.max(CONFIG.music.volume, 0), 1);
+  let fadeTimer = null;
+  let wantsPlaying = false;       // what the guest asked for
+  let pausedByTab = false;        // paused only because the tab was hidden
+
+  function setUi(on) {
+    btn.setAttribute('aria-pressed', String(on));
+    btn.setAttribute('aria-label', on ? 'Pause background music' : 'Play background music');
+  }
+
+  function fadeTo(level, done) {
+    window.clearInterval(fadeTimer);
+    const steps = 24;
+    const stepMs = CONFIG.music.fadeMs / steps;
+    const from = audio.volume;
+    let i = 0;
+    fadeTimer = window.setInterval(function () {
+      i += 1;
+      audio.volume = Math.min(Math.max(from + (level - from) * (i / steps), 0), 1);
+      if (i >= steps) { window.clearInterval(fadeTimer); if (done) done(); }
+    }, stepMs);
+  }
+
+  async function start() {
+    wantsPlaying = true;
+    audio.volume = 0;
+    try {
+      await audio.play();
+      setUi(true);
+      fadeTo(target);
+    } catch (err) {
+      wantsPlaying = false;
+      setUi(false);
+      showToast('Sorry, the music could not be played.');
+    }
+  }
+
+  function stop() {
+    wantsPlaying = false;
+    setUi(false);
+    fadeTo(0, function () { audio.pause(); });
+  }
+
+  btn.addEventListener('click', function () {
+    if (wantsPlaying) stop(); else start();
+  });
+
+  // Never keep playing in a hidden tab
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden && wantsPlaying && !audio.paused) {
+      pausedByTab = true;
+      audio.pause();
+    } else if (!document.hidden && pausedByTab && wantsPlaying) {
+      pausedByTab = false;
+      audio.play().catch(function () { wantsPlaying = false; setUi(false); });
+    }
+  });
+
+  audio.addEventListener('error', function () { wantsPlaying = false; setUi(false); });
+  setUi(false);
+}
+
+
+/* --------------------------------------------------------------------------
    APPLY CONFIG TO THE PAGE (directions + contact links)
    -------------------------------------------------------------------------- */
 function applyConfig() {
@@ -706,5 +783,6 @@ document.addEventListener('DOMContentLoaded', function () {
   initScrollAnimations();
   initCountdown();
   initParallax();
+  initMusic();
   initOpeningVideo();                           // last: it decides when the hero animates in
 });

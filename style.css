@@ -1186,6 +1186,38 @@ html:not(.js) .timeline__marker { background: var(--gold); }
 .nav-visible .fab { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .4s var(--ease), visibility 0s linear .4s; }
 @media (hover: hover) { .fab:hover { background: var(--gold); color: var(--emerald); } }
 
+.music-btn {
+  position: fixed;
+  left: max(1rem, env(safe-area-inset-left));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px; height: 48px;
+  color: var(--gold);
+  background: rgba(5, 40, 25, .94);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  transition: background-color .3s var(--ease), color .3s var(--ease);
+}
+.music-btn__bars { display: flex; align-items: flex-end; gap: 3px; height: 16px; }
+.music-btn__bars i {
+  display: block;
+  width: 2px;
+  height: 5px;
+  background: currentColor;
+  border-radius: 1px;
+  transition: height .3s var(--ease);
+}
+/* Off: a calm, flat line of bars. On: they gently pulse. */
+.music-btn[aria-pressed="true"] .music-btn__bars i { animation: music-bar 1.1s ease-in-out infinite; }
+.music-btn[aria-pressed="true"] .music-btn__bars i:nth-child(2) { animation-delay: -.35s; }
+.music-btn[aria-pressed="true"] .music-btn__bars i:nth-child(3) { animation-delay: -.7s; }
+.music-btn[aria-pressed="true"] .music-btn__bars i:nth-child(4) { animation-delay: -.2s; }
+@keyframes music-bar { 0%, 100% { height: 4px; } 50% { height: 16px; } }
+@media (hover: hover) { .music-btn:hover { background: var(--gold); color: var(--emerald); } }
+
 .share-panel {
   position: fixed;
   inset: 0;
@@ -1452,6 +1484,7 @@ html.reveal-failsafe body { overflow: auto; height: auto; }
   .js .timeline::before { transform: none; }
   .js .botanical path { stroke-dashoffset: 0; }
   .scroll-cue__line::after { animation: none; transform: none; opacity: .6; }
+  .music-btn[aria-pressed="true"] .music-btn__bars i { animation: none; height: 12px; }
   .nature__bg { transform: none !important; will-change: auto; }
   .intro { display: none !important; }
   html.intro-pending, html.intro-active, html.intro-pending body, html.intro-active body { overflow: auto; height: auto; }

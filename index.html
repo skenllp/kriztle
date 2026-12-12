@@ -514,6 +514,13 @@
     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4M5 12v6a2 2 0 002 2h10a2 2 0 002-2v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
 
+  <!-- ============ BACKGROUND MUSIC (starts only when the guest taps) ============ -->
+  <audio id="bg-music" src="assets/audio/background-music.mp3" loop preload="none"></audio>
+  <button type="button" class="music-btn" id="music-btn" aria-pressed="false" aria-label="Play background music">
+    <span class="music-btn__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sr-only">Background music</span>
+  </button>
+
   <div class="share-panel" id="share-panel" role="dialog" aria-modal="true" aria-labelledby="share-title" hidden>
     <div class="share-panel__backdrop" data-share-close></div>
     <div class="share-panel__card">
